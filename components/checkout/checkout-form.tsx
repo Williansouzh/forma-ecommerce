@@ -192,7 +192,7 @@ export function CheckoutForm({
               autoComplete="postal-code"
               value={data.zipCode}
               onChange={(event) => set("zipCode")(maskCEP(event.target.value))}
-              className="tabular-nums"
+              className=""
               error={errors.zipCode}
             />
           </div>

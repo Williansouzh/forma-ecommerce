@@ -21,7 +21,7 @@ type Uniforms = {
  * `uPrint` e a camada que está saindo do bico acende em laranja. O corte usa a
  * altura no espaço do objeto: girar a peça não entorta as camadas.
  */
-function layeredMaterial(color: string, uniforms: Uniforms, layer: number) {
+export function layeredMaterial(color: string, uniforms: Uniforms, layer: number) {
   const material = new THREE.MeshStandardMaterial({
     color,
     roughness: 0.48,
@@ -64,7 +64,7 @@ function layeredMaterial(color: string, uniforms: Uniforms, layer: number) {
   return material;
 }
 
-function printable(geometry: THREE.BufferGeometry, color: string, layer: number) {
+export function printable(geometry: THREE.BufferGeometry, color: string, layer: number) {
   geometry.computeBoundingBox();
   const box = geometry.boundingBox!;
   const uniforms: Uniforms = {
@@ -95,7 +95,7 @@ function glyphGeometry(commands: (typeof LOGO_GLYPHS)[number]["commands"]) {
 }
 
 /** Vaso em "vaso mode": perfil torneado, com nervuras e torção opcionais. */
-function vaseGeometry(ribs: number, twist: number) {
+export function vaseGeometry(ribs: number, twist: number) {
   const profile = [
     [0.01, 0], [0.55, 0], [0.8, 0.35], [0.86, 0.8], [0.66, 1.3],
     [0.4, 1.65], [0.42, 1.9], [0.52, 2.05],

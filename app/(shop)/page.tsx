@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/sections/hero-section";
 import { LookbookSection } from "@/components/sections/lookbook-section";
-import { FeaturedProducts } from "@/components/sections/featured-products";
+import { ShowcaseSection } from "@/components/sections/showcase-section";
+import { NameMarquee } from "@/components/sections/name-marquee";
 import { CategoryIndex } from "@/components/sections/category-grid";
 import { CustomOrderSection } from "@/components/sections/custom-order-section";
 import { ProcessSection } from "@/components/sections/process-section";
@@ -54,8 +55,9 @@ export default async function HomePage() {
         a citação do ateliê, que era a terceira seção institucional seguida.
       */}
       <HeroSection image={media.hero} videoPoster={media.atelierHero} />
+      <ShowcaseSection />
+      <NameMarquee />
       <CategoryIndex categories={withProductCounts(products)} />
-      <FeaturedProducts />
       <CustomOrderSection />
       <ProcessSection videoPoster={media.atelierProcess} />
       <LookbookSection photos={media.lookbook} />

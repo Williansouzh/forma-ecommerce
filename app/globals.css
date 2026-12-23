@@ -110,7 +110,6 @@ body {
   color: var(--color-text-primary);
   font-size: 17px;
   line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
 }
 
 /*
@@ -189,6 +188,50 @@ body {
    */
   .section-rhythm {
     margin-top: clamp(64px, 8vw, 96px);
+  }
+
+  .marquee-track {
+    animation: marquee 40s linear infinite;
+  }
+
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+      animation: none;
+    }
+
+    .marquee {
+      overflow-x: auto;
+    }
+  }
+
+  .reveal {
+    display: inline-block;
+    overflow: clip;
+    overflow-clip-margin: 0.12em;
+    vertical-align: top;
+  }
+
+  .reveal > span {
+    display: inline-block;
+  }
+
+  .reveal[data-state="hidden"] > span {
+    transform: translateY(115%);
+  }
+
+  .reveal[data-state="shown"] > span {
+    transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 
   /* Resposta ao toque de todo botão: a peça cede um pouco. */
@@ -273,14 +316,9 @@ body {
   }
 
   .label {
-    @apply text-[0.75rem] font-semibold uppercase tracking-[0.12em];
+    @apply text-[0.875rem] font-semibold;
   }
 
-  /* Preço, medida, prazo: a mono alinha as colunas e diz "especificação". */
-  .data {
-    font-family: var(--font-mono), ui-monospace, monospace;
-    font-variant-numeric: tabular-nums;
-  }
 
   /*
    * Faixa de rolagem horizontal com máscara nas bordas: diz que há mais

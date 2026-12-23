@@ -105,14 +105,14 @@ export function HeroSection({ image, videoPoster }: HeroSectionProps = {}) {
             />
           </div>
           <div className="px-2 pb-1 pt-3">
-            <div className="flex items-center gap-2 text-caption uppercase text-tertiary">
+            <div className="flex items-center gap-2 text-caption text-tertiary">
               <span
                 aria-hidden
                 className="size-1.5 shrink-0 rounded-full bg-accent motion-safe:animate-breathe"
               />
-              Ao vivo no ateliê
+              Impressora do ateliê
             </div>
-            <p className="data mt-1 text-[13px] text-secondary">
+            <p className="mt-1 text-[13px] text-secondary">
               Nº 001 · Vaso Canelado · camada 47 · 0,12 mm
             </p>
           </div>

@@ -122,12 +122,12 @@ export function ProductDetails({
       </h1>
 
       <div className="mt-[18px] flex flex-wrap items-baseline gap-3.5">
-        <span className="data text-[26px] font-medium">
+        <span className="text-[26px] font-medium">
           {product.price === 0 ? "Sob consulta" : formatPrice(unitPrice)}
         </span>
         {installment > 0 && (
           <span className="text-[13.5px] text-tertiary">
-            ou 3× de <span className="data">{formatPrice(installment)}</span> sem
+            ou 3× de <span className="">{formatPrice(installment)}</span> sem
             juros
           </span>
         )}
@@ -187,7 +187,7 @@ export function ProductDetails({
           >
             −
           </button>
-          <span className="min-w-8 text-center text-[15px] font-semibold tabular-nums">
+          <span className="min-w-8 text-center text-[15px] font-semibold">
             {quantity}
           </span>
           <button
@@ -233,7 +233,7 @@ export function ProductDetails({
       {buyOffscreen && !soldOut && (
         <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-border-subtle bg-surface p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-lg sm:hidden">
           <div className="min-w-0 flex-1">
-            <p className="data truncate text-[17px] font-medium">
+            <p className="truncate text-[17px] font-medium">
               {product.price === 0 ? "Sob consulta" : formatPrice(unitPrice)}
             </p>
             {variant && (
@@ -257,7 +257,7 @@ export function ProductDetails({
             className="flex justify-between gap-[18px] border-b border-border-subtle py-[13px]"
           >
             <dt className="label text-tertiary">{term}</dt>
-            <dd className="data text-right text-[14px]">{value}</dd>
+            <dd className="text-right text-[14px]">{value}</dd>
           </div>
         ))}
       </dl>

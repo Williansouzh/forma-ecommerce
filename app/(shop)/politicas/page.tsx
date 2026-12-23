@@ -39,7 +39,7 @@ export default function PoliciesPage() {
         items={[{ label: "Início", href: "/" }, { label: "Políticas" }]}
       />
       <div className="max-w-3xl">
-        <p className="text-caption uppercase text-accent">Compra segura</p>
+        <p className="text-caption text-accent">Compra segura</p>
         <h1 className="mt-2 font-display text-display-2 tracking-tight">
           Prazos, trocas e cuidados
         </h1>

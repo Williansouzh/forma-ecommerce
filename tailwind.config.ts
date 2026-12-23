@@ -77,12 +77,12 @@ const config: Config = {
         // Piso de 12px, e só para etiqueta em caixa alta. Nada de 10–11px:
         // o sistema anterior tinha texto de 10px em selo e no cartão do hero.
         caption: [
-          "12px",
-          { lineHeight: "1.35", letterSpacing: "0.12em", fontWeight: "600" },
+          "13px",
+          { lineHeight: "1.35", fontWeight: "600" },
         ],
         micro: [
-          "12px",
-          { lineHeight: "1.3", letterSpacing: "0.14em", fontWeight: "600" },
+          "13px",
+          { lineHeight: "1.3", fontWeight: "600" },
         ],
       },
       /*

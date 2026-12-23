@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         items={[{ label: "Início", href: "/" }, { label: "Privacidade" }]}
       />
       <div className="max-w-3xl">
-        <p className="text-caption uppercase text-accent">LGPD</p>
+        <p className="text-caption text-accent">LGPD</p>
         <h1 className="mt-2 font-display text-display-2 tracking-tight">
           Seus dados, sem letra miúda
         </h1>

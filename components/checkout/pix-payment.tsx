@@ -97,7 +97,7 @@ export function PixPayment({
 
       <div className="mt-5 rounded-md bg-surface-muted p-4">
         <span className="label text-tertiary">Pix copia e cola</span>
-        <p className="data mt-2 break-all text-[12.5px] leading-relaxed text-primary">
+        <p className="mt-2 break-all text-[12.5px] leading-relaxed text-primary">
           {charge.code}
         </p>
         <div className="mt-3">
@@ -109,7 +109,7 @@ export function PixPayment({
         <div className="mt-3 flex flex-col gap-3 rounded-md bg-surface-muted p-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
             <span className="label text-tertiary">Ou use a chave</span>
-            <p className="data mt-1 break-all text-body-small text-primary">
+            <p className="mt-1 break-all text-body-small text-primary">
               {charge.key}
             </p>
             {charge.receiverName && (
@@ -124,7 +124,7 @@ export function PixPayment({
 
       <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-border-subtle pt-4">
         <span className="text-body-small text-secondary">Total a pagar</span>
-        <span className="data shrink-0 whitespace-nowrap text-heading-3">
+        <span className="shrink-0 whitespace-nowrap text-heading-3">
           {formatPrice(total)}
         </span>
       </div>

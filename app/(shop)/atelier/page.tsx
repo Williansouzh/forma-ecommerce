@@ -68,7 +68,7 @@ export default async function AtelierPage() {
                 alt={media.atelierBench.alt}
               />
             </div>
-            <div className="data mt-3.5 flex justify-between text-[13px] text-tertiary">
+            <div className="mt-3.5 flex justify-between text-[13px] text-tertiary">
               <span>Bancada · em produção</span>
               <span className="text-clay">0,12 mm</span>
             </div>
@@ -89,7 +89,7 @@ export default async function AtelierPage() {
           >
             Materiais
           </h2>
-          <span className="text-caption uppercase text-tertiary">
+          <span className="text-caption text-tertiary">
             o que usamos e por quê
           </span>
         </div>
@@ -104,9 +104,9 @@ export default async function AtelierPage() {
               <p className="mb-4 mt-2.5 text-[14.5px] leading-[1.55] text-secondary">
                 {material.use}
               </p>
-              <div className="flex justify-between gap-2.5 border-t border-border-subtle pt-3 text-[12px] uppercase tracking-[0.1em] text-tertiary">
+              <div className="flex justify-between gap-2.5 border-t border-border-subtle pt-3 text-[12px] text-tertiary">
                 <span>{material.finish}</span>
-                <span className="tabular-nums">{material.time}</span>
+                <span className="">{material.time}</span>
               </div>
             </article>
           ))}

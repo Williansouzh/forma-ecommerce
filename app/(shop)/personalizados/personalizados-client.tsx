@@ -87,7 +87,7 @@ export function PersonalizadosClient() {
           animate="visible"
           className="max-w-3xl"
         >
-          <motion.p variants={fadeUp} className="text-caption uppercase text-accent">
+          <motion.p variants={fadeUp} className="text-caption text-accent">
             Sob medida
           </motion.p>
           <motion.h1
@@ -109,10 +109,10 @@ export function PersonalizadosClient() {
           {["Ideia", "Modelo 3D", "Material", "Produção", "Entrega"].map(
             (step, index) => (
               <li key={step} className="flex flex-col gap-2">
-                <span className="data text-heading-2 text-tertiary">
+                <span className="text-heading-2 text-tertiary">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="text-caption uppercase text-secondary">{step}</span>
+                <span className="text-caption text-secondary">{step}</span>
               </li>
             )
           )}
@@ -168,7 +168,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div className="flex w-full flex-col gap-1.5">
-                <label htmlFor="custom-type" className="text-caption uppercase text-secondary">
+                <label htmlFor="custom-type" className="text-caption text-secondary">
                   Tipo de peça
                 </label>
                 <select
@@ -189,7 +189,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div className="flex w-full flex-col gap-1.5">
-                <label htmlFor="custom-description" className="text-caption uppercase text-secondary">
+                <label htmlFor="custom-description" className="text-caption text-secondary">
                   Descreva sua ideia
                 </label>
                 <textarea
@@ -204,7 +204,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div>
-                <p className="text-caption uppercase text-secondary">
+                <p className="text-caption text-secondary">
                   Referências (opcional)
                 </p>
                 <input

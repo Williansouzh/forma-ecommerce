@@ -40,15 +40,14 @@ export async function CustomOrderSection() {
     >
       <div className="flex flex-wrap gap-[clamp(28px,5vw,80px)] rounded-2xl bg-surface-muted p-[clamp(28px,5vw,76px)]">
         <div className="min-w-[260px] flex-[1_1_min(100%,380px)]">
-          <span className="label text-tertiary">Sob medida</span>
 
           <h2
             id="custom-titulo"
-            className="mt-[18px] font-display text-display-2"
+            className="font-display text-display-2"
           >
-            Você imagina.
+            Manda uma foto.
             <br />
-            <em className="italic text-accent">A gente imprime.</em>
+            <span className="text-accent">A gente modela.</span>
           </h2>
 
           <p className="mt-[22px] max-w-[380px] text-body text-secondary">
@@ -83,7 +82,7 @@ export async function CustomOrderSection() {
               key={step.title}
               className="flex gap-[18px] border-t border-border-strong py-[18px]"
             >
-              <span className="shrink-0 pt-[5px] text-micro font-bold tabular-nums text-clay">
+              <span className="shrink-0 pt-[5px] text-micro font-bold text-clay">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <span>

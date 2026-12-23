@@ -117,7 +117,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                     <span className="min-w-0 break-words font-display text-[17px]">
                       {item.name}
                     </span>
-                    <span className="shrink-0 whitespace-nowrap text-[14px] font-semibold tabular-nums">
+                    <span className="shrink-0 whitespace-nowrap text-[14px] font-semibold">
                       {formatPrice(item.price)}
                     </span>
                   </div>

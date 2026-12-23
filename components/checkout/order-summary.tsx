@@ -74,7 +74,7 @@ export function OrderSummary({
           </span>
         </span>
         <span className="flex shrink-0 items-center gap-2">
-          <motion.span className="data text-[17px] font-medium tabular-nums">
+          <motion.span className="text-[17px] font-medium">
             {display}
           </motion.span>
           <ChevronDown
@@ -126,12 +126,12 @@ export function OrderSummary({
                   {item.name}
                 </p>
                 {item.variantName && (
-                  <p className="text-micro uppercase text-tertiary">
+                  <p className="text-micro text-tertiary">
                     {item.variantName}
                   </p>
                 )}
               </div>
-              <p className="shrink-0 whitespace-nowrap text-body-small tabular-nums text-secondary">
+              <p className="shrink-0 whitespace-nowrap text-body-small text-secondary">
                 {formatPrice(item.price * item.quantity)}
               </p>
             </li>
@@ -141,20 +141,20 @@ export function OrderSummary({
         <dl className="mt-6 space-y-2 border-t border-border-subtle pt-4 text-body-small">
           <div className="flex justify-between gap-3 text-secondary">
             <dt className="min-w-0">Subtotal</dt>
-            <dd className="shrink-0 whitespace-nowrap tabular-nums">
+            <dd className="shrink-0 whitespace-nowrap">
               {formatPrice(totals.subtotal)}
             </dd>
           </div>
           <div className="flex justify-between gap-3 text-secondary">
             <dt className="min-w-0">Frete</dt>
-            <dd className="shrink-0 whitespace-nowrap tabular-nums">
+            <dd className="shrink-0 whitespace-nowrap">
               {totals.shipping === 0 ? "Grátis" : formatPrice(totals.shipping)}
             </dd>
           </div>
           {pixDiscount > 0 && (
             <div className="flex justify-between gap-3 text-success">
               <dt className="min-w-0">Desconto Pix (5%)</dt>
-              <dd className="shrink-0 whitespace-nowrap tabular-nums">
+              <dd className="shrink-0 whitespace-nowrap">
                 −{formatPrice(Math.round(totals.subtotal * pixDiscount))}
               </dd>
             </div>
@@ -162,7 +162,7 @@ export function OrderSummary({
           {productionDays !== null && (
             <div className="flex justify-between gap-3 text-secondary">
               <dt className="min-w-0">Prazo de produção</dt>
-              <dd className="shrink-0 whitespace-nowrap tabular-nums">
+              <dd className="shrink-0 whitespace-nowrap">
                 até {productionDays} dias úteis
               </dd>
             </div>
@@ -170,7 +170,7 @@ export function OrderSummary({
           <div className="flex justify-between gap-3 border-t border-border-subtle pt-3 text-heading-3">
             <dt className="min-w-0">Total</dt>
             <motion.dd
-              className="shrink-0 whitespace-nowrap tabular-nums"
+              className="shrink-0 whitespace-nowrap"
               aria-live="polite"
             >
               {display}
@@ -178,7 +178,7 @@ export function OrderSummary({
           </div>
         </dl>
 
-        <p className="mt-4 text-caption uppercase text-tertiary">
+        <p className="mt-4 text-caption text-tertiary">
           Pagamento seguro · Pix, cartão ou boleto
         </p>
       </div>

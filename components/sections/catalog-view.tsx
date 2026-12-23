@@ -170,7 +170,7 @@ export function CatalogView({
       <div className="flex flex-wrap items-end justify-between gap-5 border-b border-border-strong pb-6 pt-5">
         <h1 className="font-display text-display-2">{title}</h1>
         <span className="text-body-small text-tertiary">
-          <span className="data">{products.length}</span>
+          <span className="">{products.length}</span>
           {products.length === 1
             ? " peça · impressa depois do pedido"
             : " peças · impressas depois do pedido"}
@@ -234,7 +234,7 @@ export function CatalogView({
       <div className="mb-[clamp(28px,4vw,44px)] mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <div className="flex min-w-0 flex-wrap items-center gap-x-3">
           <span className="text-body-small text-tertiary" aria-live="polite">
-            <span className="data">{items.length}</span>
+            <span className="">{items.length}</span>
             {items.length === 1 ? " resultado" : " resultados"}
           </span>
           {activeCount > 0 && (
@@ -259,7 +259,7 @@ export function CatalogView({
           <SlidersHorizontal size={16} strokeWidth={1.75} aria-hidden />
           Filtrar e ordenar
           {activeCount > 0 && (
-            <span className="data rounded-full bg-primary px-1.5 text-[12px] text-background">
+            <span className="rounded-full bg-primary px-1.5 text-[12px] text-background">
               {activeCount}
             </span>
           )}

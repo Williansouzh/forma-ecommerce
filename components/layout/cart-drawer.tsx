@@ -106,7 +106,7 @@ export function CartDrawer() {
               <>
                 <div className="border-b border-border-subtle px-6 py-4">
                   {missingForFreeShipping > 0 ? (
-                    <p className="text-caption uppercase text-secondary">
+                    <p className="text-caption text-secondary">
                       Faltam{" "}
                       <span className="text-accent">
                         {formatPrice(missingForFreeShipping)}
@@ -114,7 +114,7 @@ export function CartDrawer() {
                       para frete grátis
                     </p>
                   ) : (
-                    <p className="text-caption uppercase text-success">
+                    <p className="text-caption text-success">
                       Você ganhou frete grátis
                     </p>
                   )}
@@ -186,7 +186,7 @@ export function CartDrawer() {
                             </button>
                           </div>
                           {item.variantName && (
-                            <p className="mt-0.5 text-micro uppercase text-tertiary">
+                            <p className="mt-0.5 text-micro text-tertiary">
                               {item.variantName}
                             </p>
                           )}
@@ -206,7 +206,7 @@ export function CartDrawer() {
                               >
                                 −
                               </button>
-                              <span className="w-8 text-center text-body-small tabular-nums">
+                              <span className="w-8 text-center text-body-small">
                                 {item.quantity}
                               </span>
                               <button
@@ -224,7 +224,7 @@ export function CartDrawer() {
                                 +
                               </button>
                             </div>
-                            <p className="text-body-small font-medium tabular-nums">
+                            <p className="text-body-small font-medium">
                               {formatPrice(item.price * item.quantity)}
                             </p>
                           </div>
@@ -237,17 +237,17 @@ export function CartDrawer() {
                 <div className="shrink-0 space-y-2 border-t border-border-subtle px-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5">
                   <div className="flex justify-between text-body-small text-secondary">
                     <span>Subtotal</span>
-                    <span className="tabular-nums">{formatPrice(totals.subtotal)}</span>
+                    <span className="">{formatPrice(totals.subtotal)}</span>
                   </div>
                   <div className="flex justify-between text-body-small text-secondary">
                     <span>Frete</span>
-                    <span className="tabular-nums">
+                    <span className="">
                       {totals.shipping === 0 ? "Grátis" : formatPrice(totals.shipping)}
                     </span>
                   </div>
                   <div className="flex justify-between border-t border-border-subtle pt-3 text-heading-3">
                     <span>Total</span>
-                    <span className="tabular-nums">{formatPrice(totals.total)}</span>
+                    <span className="">{formatPrice(totals.total)}</span>
                   </div>
                   <button
                     type="button"
@@ -256,7 +256,7 @@ export function CartDrawer() {
                   >
                     Finalizar compra
                   </button>
-                  <p className="text-center text-micro uppercase tracking-[0.08em] text-tertiary">
+                  <p className="text-center text-micro text-tertiary">
                     Pagamento seguro · troca por defeito de fabricação
                   </p>
                   <button

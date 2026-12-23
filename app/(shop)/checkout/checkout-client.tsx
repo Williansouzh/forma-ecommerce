@@ -77,7 +77,7 @@ export function CheckoutClient({
             Obrigado, {order.data.firstName}! Enviamos a confirmação para{" "}
             <span className="font-medium text-primary">{order.data.email}</span>.
           </p>
-          <p className="mt-6 inline-block rounded-lg border border-border-strong bg-surface-muted px-5 py-2.5 text-heading-3 tabular-nums tracking-wide">
+          <p className="mt-6 inline-block rounded-lg border border-border-strong bg-surface-muted px-5 py-2.5 text-heading-3">
             {order.id}
           </p>
 
@@ -146,7 +146,7 @@ export function CheckoutClient({
                     <span className="hidden h-px flex-1 bg-border-subtle sm:block" />
                   )}
                 </span>
-                <span className="text-micro uppercase leading-tight text-secondary">
+                <span className="text-micro leading-tight text-secondary">
                   {stage}
                 </span>
               </li>

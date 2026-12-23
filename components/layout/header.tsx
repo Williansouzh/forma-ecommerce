@@ -105,7 +105,7 @@ export function Header() {
               initial={false}
               animate={hasHydrated && cartCount > 0 ? { scale: [1, 1.3, 1] } : {}}
               transition={{ duration: 0.4 }}
-              className="text-[13px] font-semibold tabular-nums"
+              className="text-[13px] font-semibold"
             >
               {hasHydrated ? cartCount : 0}
             </motion.span>

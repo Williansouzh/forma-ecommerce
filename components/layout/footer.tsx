@@ -44,7 +44,6 @@ export async function Footer() {
 
           <p className="mt-3.5 max-w-[320px] text-body-small text-secondary">
             Objetos impressos em 3D, um por vez, em Campina Grande — PB.
-            Transformando ideias em coisas que dá pra segurar.
           </p>
 
           {whatsappUrl && (

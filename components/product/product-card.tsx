@@ -138,7 +138,7 @@ export function ProductCard({
         )}
 
         {product.badge && (
-          <span className="absolute left-3 right-3 top-3 w-fit rounded-full bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
+          <span className="absolute left-3 right-3 top-3 w-fit rounded-full bg-background/95 px-2.5 py-1 text-caption text-primary">
             {product.badge}
           </span>
         )}
@@ -147,7 +147,7 @@ export function ProductCard({
             mede ~247px e, com só `left-3`, escorria por cima da foto inteira
             num card de 136px. */}
         {showCategory && category && (
-          <span className="absolute bottom-3 left-3 right-3 flex w-fit items-center gap-1.5 rounded-full bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
+          <span className="absolute bottom-3 left-3 right-3 flex w-fit items-center gap-1.5 rounded-full bg-background/95 px-2.5 py-1 text-caption text-primary">
             <span aria-hidden className="cat-bg size-2 shrink-0 rounded-full" />
             <span className="line-clamp-2">{category.name}</span>
           </span>
@@ -192,7 +192,7 @@ export function ProductCard({
 
           {/* Cada preço é indivisível, mas o par pode quebrar entre si: com
               promocional são dois números de ~122px na mesma linha. */}
-          <span className="data flex shrink-0 flex-wrap items-baseline gap-x-2 text-[15px] font-medium sm:text-[17px]">
+          <span className="flex shrink-0 flex-wrap items-baseline gap-x-2 text-[15px] font-medium sm:text-[17px]">
             {product.price === 0 ? (
               <span className="text-body-small font-sans">Sob consulta</span>
             ) : (
@@ -224,7 +224,7 @@ export function ProductCard({
         */}
         <div className="mt-1.5 flex flex-wrap items-center gap-x-4">
           {note && (
-            <span className="data text-[13px] text-tertiary">{note}</span>
+            <span className="text-[13px] text-tertiary">{note}</span>
           )}
 
           {/* Visível por padrão; só se esconde atrás do hover onde existe

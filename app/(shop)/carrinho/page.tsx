@@ -103,11 +103,11 @@ export default function CartPage() {
                         {item.name}
                       </Link>
                       {item.variantName && (
-                        <p className="text-caption uppercase text-tertiary">
+                        <p className="text-caption text-tertiary">
                           {item.variantName}
                         </p>
                       )}
-                      <p className="text-body-small tabular-nums text-secondary">
+                      <p className="text-body-small text-secondary">
                         {formatPrice(item.price)} / unidade
                       </p>
                     </div>
@@ -127,7 +127,7 @@ export default function CartPage() {
                         >
                           −
                         </button>
-                        <span className="w-8 text-center text-body-small tabular-nums">
+                        <span className="w-8 text-center text-body-small">
                           {item.quantity}
                         </span>
                         <button
@@ -148,7 +148,7 @@ export default function CartPage() {
                       {/* `w-24` eram 96px fixos para um número que, em peça de
                           cinco dígitos, mede 122px — e transbordava a coluna
                           entre 640 e 768px, onde a linha fica mais apertada. */}
-                      <p className="ml-auto shrink-0 whitespace-nowrap text-right font-medium tabular-nums sm:ml-0 sm:min-w-24">
+                      <p className="ml-auto shrink-0 whitespace-nowrap text-right font-medium sm:ml-0 sm:min-w-24">
                         {formatPrice(item.price * item.quantity)}
                       </p>
                       <button
@@ -187,17 +187,17 @@ export default function CartPage() {
               <dl className="mt-5 space-y-2.5 text-body-small">
                 <div className="flex justify-between text-secondary">
                   <dt>Subtotal</dt>
-                  <dd className="tabular-nums">{formatPrice(totals.subtotal)}</dd>
+                  <dd className="">{formatPrice(totals.subtotal)}</dd>
                 </div>
                 <div className="flex justify-between text-secondary">
                   <dt>Frete</dt>
-                  <dd className="tabular-nums">
+                  <dd className="">
                     {totals.shipping === 0 ? "Grátis" : formatPrice(totals.shipping)}
                   </dd>
                 </div>
                 <div className="flex justify-between border-t border-border-subtle pt-4 text-heading-3">
                   <dt>Total</dt>
-                  <dd className="tabular-nums">{formatPrice(totals.total)}</dd>
+                  <dd className="">{formatPrice(totals.total)}</dd>
                 </div>
               </dl>
               <div className="mt-5">
@@ -209,7 +209,7 @@ export default function CartPage() {
               >
                 Finalizar compra
               </Link>
-              <p className="mt-3 text-center text-micro uppercase tracking-[0.08em] text-tertiary">
+              <p className="mt-3 text-center text-micro text-tertiary">
                 Compra segura · troca por defeito de fabricação
               </p>
               <Link

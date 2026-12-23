@@ -57,7 +57,7 @@ function CategoryBlock({ category }: { category: Category }) {
         <h3 className="min-w-0 break-words font-display text-heading-3 transition-colors duration-200 group-hover:text-accent">
           {category.name}
         </h3>
-        <span className="data shrink-0 whitespace-nowrap text-[13px] text-tertiary">
+        <span className="shrink-0 whitespace-nowrap text-[13px] text-tertiary">
           {/* Sob medida não tem catálogo fechado: contar peças ali mentiria. */}
           {isCustom
             ? "sob encomenda"
