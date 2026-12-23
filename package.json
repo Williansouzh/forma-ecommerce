@@ -33,6 +33,7 @@
     "react-dom": "^19.0.0",
     "sharp": "^0.35.4",
     "tailwind-merge": "^2.6.0",
+    "three": "^0.188.0",
     "zustand": "^5.0.3"
   },
   "devDependencies": {
@@ -41,6 +42,7 @@
     "@types/qrcode": "^1.5.5",
     "@types/react": "^19.0.4",
     "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.188.0",
     "@vitest/coverage-v8": "^5.0.0",
     "autoprefixer": "^10.4.20",
     "esbuild": "^0.28.2",

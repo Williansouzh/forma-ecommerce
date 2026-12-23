@@ -119,7 +119,7 @@ export function SearchOverlay() {
 
               {!query && (
                 <div className="mt-8">
-                  <p className="text-caption uppercase text-tertiary">
+                  <p className="text-caption text-tertiary">
                     Buscas populares
                   </p>
                   <div className="mt-3 flex flex-wrap gap-2">
@@ -134,7 +134,7 @@ export function SearchOverlay() {
                       </button>
                     ))}
                   </div>
-                  <p className="mt-10 text-caption uppercase text-tertiary">
+                  <p className="mt-10 text-caption text-tertiary">
                     Coleções
                   </p>
                   <ul className="mt-3 space-y-1">
@@ -172,7 +172,7 @@ export function SearchOverlay() {
                     </p>
                   ) : (
                     <>
-                      <p className="text-caption uppercase text-tertiary">
+                      <p className="text-caption text-tertiary">
                         {results.length}{" "}
                         {results.length === 1 ? "resultado" : "resultados"}
                       </p>
@@ -184,7 +184,7 @@ export function SearchOverlay() {
                               onClick={closeSearch}
                               className="group flex items-center gap-4 rounded-md px-2 py-3 transition-colors hover:bg-surface-muted"
                             >
-                              <div className="relative size-14 shrink-0 overflow-hidden rounded-md border border-border-subtle bg-surface-muted">
+                              <div className="relative size-14 shrink-0 overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                                 <Image
                                   src={product.images[0]?.url ?? ""}
                                   alt=""
@@ -197,11 +197,11 @@ export function SearchOverlay() {
                                 <p className="truncate text-body-small font-medium group-hover:text-accent">
                                   {product.name}
                                 </p>
-                                <p className="text-caption uppercase text-tertiary">
+                                <p className="text-caption text-tertiary">
                                   {product.category}
                                 </p>
                               </div>
-                              <p className="text-body-small tabular-nums text-secondary">
+                              <p className="text-body-small text-secondary">
                                 {formatPrice(product.price)}
                               </p>
                             </Link>

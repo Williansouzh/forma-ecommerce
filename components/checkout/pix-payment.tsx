@@ -51,7 +51,7 @@ function CopyButton({
     <button
       type="button"
       onClick={copy}
-      className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-border-strong px-4 text-[14px] font-medium text-primary transition-colors hover:border-accent hover:text-accent"
+      className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-border-strong px-4 text-[14px] font-medium text-primary transition-colors hover:border-accent hover:text-accent"
     >
       {copied ? (
         <Check size={15} strokeWidth={2} aria-hidden />
@@ -85,7 +85,7 @@ export function PixPayment({
   return (
     <section
       aria-labelledby="pix-titulo"
-      className="mt-10 rounded-lg border border-border-strong bg-surface p-[clamp(18px,4vw,28px)] text-left"
+      className="mt-10 rounded-2xl border border-border-strong bg-surface p-[clamp(18px,4vw,28px)] text-left"
     >
       <h2 id="pix-titulo" className="font-display text-heading-3">
         Pague com Pix
@@ -97,7 +97,7 @@ export function PixPayment({
 
       <div className="mt-5 rounded-md bg-surface-muted p-4">
         <span className="label text-tertiary">Pix copia e cola</span>
-        <p className="data mt-2 break-all text-[12.5px] leading-relaxed text-primary">
+        <p className="mt-2 break-all text-[12.5px] leading-relaxed text-primary">
           {charge.code}
         </p>
         <div className="mt-3">
@@ -109,7 +109,7 @@ export function PixPayment({
         <div className="mt-3 flex flex-col gap-3 rounded-md bg-surface-muted p-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
             <span className="label text-tertiary">Ou use a chave</span>
-            <p className="data mt-1 break-all text-body-small text-primary">
+            <p className="mt-1 break-all text-body-small text-primary">
               {charge.key}
             </p>
             {charge.receiverName && (
@@ -124,7 +124,7 @@ export function PixPayment({
 
       <div className="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-border-subtle pt-4">
         <span className="text-body-small text-secondary">Total a pagar</span>
-        <span className="data shrink-0 whitespace-nowrap text-heading-3">
+        <span className="shrink-0 whitespace-nowrap text-heading-3">
           {formatPrice(total)}
         </span>
       </div>
@@ -137,7 +137,7 @@ export function PixPayment({
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
-          className="mt-5 flex min-h-12 w-full items-center justify-center gap-2.5 rounded-md bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent"
+          className="mt-5 flex min-h-12 w-full items-center justify-center gap-2.5 rounded-full bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent"
         >
           <MessageCircle size={17} strokeWidth={1.75} aria-hidden />
           Enviar comprovante no WhatsApp

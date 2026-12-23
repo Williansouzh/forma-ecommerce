@@ -122,12 +122,12 @@ export function ProductDetails({
       </h1>
 
       <div className="mt-[18px] flex flex-wrap items-baseline gap-3.5">
-        <span className="data text-[26px] font-medium">
+        <span className="text-[26px] font-medium">
           {product.price === 0 ? "Sob consulta" : formatPrice(unitPrice)}
         </span>
         {installment > 0 && (
           <span className="text-[13.5px] text-tertiary">
-            ou 3× de <span className="data">{formatPrice(installment)}</span> sem
+            ou 3× de <span className="">{formatPrice(installment)}</span> sem
             juros
           </span>
         )}
@@ -138,7 +138,7 @@ export function ProductDetails({
       </p>
 
       {/* A caixa areia isola o prazo do resto: é o que a pessoa volta para reler. */}
-      <p className="mt-[18px] bg-surface-muted px-3.5 py-3 text-body-small text-primary">
+      <p className="mt-[18px] rounded-lg bg-surface-muted px-3.5 py-3 text-body-small text-primary">
         {availLong}
       </p>
 
@@ -157,7 +157,7 @@ export function ProductDetails({
                     setQuantity(1);
                   }}
                   aria-pressed={active}
-                  className={`flex min-h-11 items-center gap-[9px] rounded-md border py-0 pl-2.5 pr-3.5 text-[13px] transition-colors ${
+                  className={`flex min-h-11 items-center gap-[9px] rounded-full border py-0 pl-2.5 pr-3.5 text-[13px] transition-colors ${
                     active
                       ? "border-primary"
                       : "border-border-strong hover:border-accent"
@@ -177,7 +177,7 @@ export function ProductDetails({
       )}
 
       <div className="mt-[26px] flex flex-wrap gap-3">
-        <div className="flex items-center rounded-md border border-border-strong">
+        <div className="flex items-center rounded-full border border-border-strong">
           <button
             type="button"
             onClick={() => setQuantity((value) => Math.max(1, value - 1))}
@@ -187,7 +187,7 @@ export function ProductDetails({
           >
             −
           </button>
-          <span className="min-w-8 text-center text-[15px] font-semibold tabular-nums">
+          <span className="min-w-8 text-center text-[15px] font-semibold">
             {quantity}
           </span>
           <button
@@ -206,7 +206,7 @@ export function ProductDetails({
           type="button"
           onClick={addToCart}
           disabled={soldOut}
-          className="min-h-[54px] flex-[1_1_200px] rounded-md bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent disabled:cursor-not-allowed disabled:opacity-40"
+          className="min-h-[54px] flex-[1_1_200px] rounded-full bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent disabled:cursor-not-allowed disabled:opacity-40"
         >
           {soldOut
             ? "Esgotado"
@@ -233,7 +233,7 @@ export function ProductDetails({
       {buyOffscreen && !soldOut && (
         <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-border-subtle bg-surface p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-lg sm:hidden">
           <div className="min-w-0 flex-1">
-            <p className="data truncate text-[17px] font-medium">
+            <p className="truncate text-[17px] font-medium">
               {product.price === 0 ? "Sob consulta" : formatPrice(unitPrice)}
             </p>
             {variant && (
@@ -243,7 +243,7 @@ export function ProductDetails({
           <button
             type="button"
             onClick={addToCart}
-            className="min-h-12 shrink-0 rounded-md bg-primary px-6 text-[15px] font-semibold text-background"
+            className="min-h-12 shrink-0 rounded-full bg-primary px-6 text-[15px] font-semibold text-background"
           >
             {unitPrice === 0 ? "Pedir orçamento" : "Adicionar"}
           </button>
@@ -257,7 +257,7 @@ export function ProductDetails({
             className="flex justify-between gap-[18px] border-b border-border-subtle py-[13px]"
           >
             <dt className="label text-tertiary">{term}</dt>
-            <dd className="data text-right text-[14px]">{value}</dd>
+            <dd className="text-right text-[14px]">{value}</dd>
           </div>
         ))}
       </dl>

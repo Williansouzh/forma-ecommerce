@@ -8,10 +8,10 @@ export function AtelierNumbers() {
         <div key={item.label} className="flex-[1_1_160px]">
           <dt className="sr-only">{item.label}</dt>
           <dd>
-            <span className="block whitespace-nowrap font-display text-display-2 tabular-nums">
+            <span className="block whitespace-nowrap font-display text-display-2">
               {item.value}
             </span>
-            <span className="mt-2 block text-caption uppercase text-tertiary">
+            <span className="mt-2 block text-caption text-tertiary">
               {item.label}
             </span>
           </dd>

@@ -1,5 +1,6 @@
 "use client";
 
+import { Tilt } from "@/components/shared/tilt";
 import Image from "next/image";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
@@ -22,7 +23,8 @@ export function ProductGallery({ product }: { product: Product }) {
 
   return (
     <div className="min-w-[280px] flex-[1_1_min(100%,560px)]">
-      <div className="group relative aspect-[4/5] overflow-hidden bg-surface-muted">
+      <Tilt>
+      <div className="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-muted">
         {/*
           `initial={false}`: sem isso a foto principal do produto montava em
           `opacity: 0` e só aparecia quando o framer-motion hidratasse e
@@ -51,6 +53,7 @@ export function ProductGallery({ product }: { product: Product }) {
           </motion.div>
         </AnimatePresence>
       </div>
+      </Tilt>
 
       {images.length > 1 && (
         <div
@@ -66,7 +69,7 @@ export function ProductGallery({ product }: { product: Product }) {
               aria-label={`Ver imagem ${index + 1}: ${image.alt}`}
               onClick={() => setActiveIndex(index)}
               className={cn(
-                "relative aspect-square w-[82px] shrink-0 overflow-hidden rounded-md border bg-surface-muted transition-colors",
+                "relative aspect-square w-[82px] shrink-0 overflow-hidden rounded-2xl border bg-surface-muted transition-colors",
                 index === activeIndex
                   ? "border-primary"
                   : "border-border-strong hover:border-accent"

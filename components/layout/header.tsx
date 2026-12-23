@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, Search, ShoppingBag, X } from "lucide-react";
@@ -14,6 +15,7 @@ import { EASE_OUT } from "@/lib/animations";
 
 export function Header() {
   const scrolled = useScroll(50);
+  const pathname = usePathname();
   const cartCount = useCartStore((state) => getCartTotals(state.items).count);
   const hasHydrated = useCartStore((state) => state.hasHydrated);
   const openCart = useUIStore((state) => state.openCart);
@@ -65,12 +67,13 @@ export function Header() {
           aria-label="Navegação principal"
           className="hidden min-w-0 flex-1 lg:block"
         >
-          <ul className="flex items-center gap-[clamp(14px,2.2vw,30px)]">
+          <ul className="flex items-center gap-1">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="whitespace-nowrap border-b border-transparent pb-0.5 text-[13.5px] font-medium tracking-[0.02em] text-primary transition-colors duration-300 hover:border-accent hover:text-accent"
+                  aria-current={pathname.startsWith(link.href) ? "page" : undefined}
+                  className="btn-press inline-flex min-h-10 items-center whitespace-nowrap rounded-full px-4 text-[14px] font-medium text-primary hover:bg-surface-muted aria-[current=page]:bg-primary aria-[current=page]:text-background"
                 >
                   {link.label}
                 </Link>
@@ -84,7 +87,7 @@ export function Header() {
             type="button"
             onClick={openSearch}
             aria-label="Buscar produtos"
-            className="grid size-11 place-items-center rounded-md border border-transparent text-primary transition-colors hover:border-border-strong"
+            className="grid size-11 place-items-center rounded-full border border-transparent text-primary transition-colors hover:border-border-strong"
           >
             <Search size={19} strokeWidth={1} />
           </button>
@@ -92,7 +95,7 @@ export function Header() {
             type="button"
             onClick={openCart}
             aria-label={`Sacola${hasHydrated && cartCount > 0 ? ` com ${cartCount} itens` : " vazia"}`}
-            className="flex h-11 items-center gap-[9px] rounded-md border border-border-strong px-3.5 text-primary transition-colors hover:border-accent hover:text-accent"
+            className="flex h-11 items-center gap-[9px] rounded-full border border-border-strong px-3.5 text-primary transition-colors hover:border-accent hover:text-accent"
           >
             <ShoppingBag size={18} strokeWidth={1} />
             {/* Antes da hidratação o carrinho ainda não foi lido do storage;
@@ -102,7 +105,7 @@ export function Header() {
               initial={false}
               animate={hasHydrated && cartCount > 0 ? { scale: [1, 1.3, 1] } : {}}
               transition={{ duration: 0.4 }}
-              className="text-[13px] font-semibold tabular-nums"
+              className="text-[13px] font-semibold"
             >
               {hasHydrated ? cartCount : 0}
             </motion.span>
