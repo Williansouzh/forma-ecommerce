@@ -54,8 +54,8 @@ export default function CartPage() {
       </h1>
 
       {!hasHydrated ? null : items.length === 0 ? (
-        <div className="mt-16 flex flex-col items-center gap-4 border border-dashed border-primary bg-surface py-24 text-center">
-          <span className="flex size-16 items-center justify-center border border-primary bg-surface-muted text-tertiary">
+        <div className="mt-16 flex flex-col items-center gap-4 rounded-2xl border border-dashed border-border-strong bg-surface py-24 text-center">
+          <span className="flex size-16 items-center justify-center rounded-full border border-border-strong bg-surface-muted text-tertiary">
             <ShoppingBag size={26} />
           </span>
           <p className="font-display text-heading-3">Seu carrinho está vazio</p>
@@ -64,7 +64,7 @@ export default function CartPage() {
           </p>
           <Link
             href="/colecoes"
-            className="mt-2 inline-flex h-12 items-center border border-primary bg-primary px-8 label text-background transition-colors hover:bg-transparent hover:text-primary"
+            className="mt-2 inline-flex h-12 items-center rounded-full bg-primary px-8 label text-background transition-colors hover:bg-accent"
           >
             Explorar coleções
           </Link>
@@ -84,7 +84,7 @@ export default function CartPage() {
                     transition={{ duration: 0.3 }}
                     className="flex flex-col gap-4 py-6 sm:flex-row sm:items-center"
                   >
-                    <div className="relative size-24 shrink-0 overflow-hidden border border-primary bg-surface-muted">
+                    <div className="relative size-24 shrink-0 overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                       {item.image && (
                         <Image
                           src={item.image}
@@ -112,7 +112,7 @@ export default function CartPage() {
                       </p>
                     </div>
                     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 sm:flex-nowrap sm:justify-end sm:gap-x-6">
-                      <div className="inline-flex h-11 items-center border border-primary">
+                      <div className="inline-flex h-11 items-center rounded-full border border-border-strong">
                         <button
                           type="button"
                           onClick={() =>
@@ -167,7 +167,7 @@ export default function CartPage() {
 
             <aside
               aria-label="Resumo do pedido"
-              className="h-fit border border-border-strong bg-surface p-8 lg:sticky lg:top-28"
+              className="h-fit rounded-2xl border border-border-subtle bg-surface p-8 lg:sticky lg:top-28"
             >
               <h2 className="font-display text-heading-3">Resumo</h2>
               <ul className="mt-4 grid gap-2 border-b border-border-subtle pb-4 text-caption text-tertiary">
@@ -205,7 +205,7 @@ export default function CartPage() {
               </div>
               <Link
                 href="/checkout"
-                className="mt-6 flex h-13 w-full items-center justify-center border border-primary bg-primary py-3.5 label text-background transition-all hover:bg-transparent hover:text-primary"
+                className="mt-6 flex h-13 w-full items-center justify-center rounded-full bg-primary py-3.5 label text-background transition-all hover:bg-accent"
               >
                 Finalizar compra
               </Link>

@@ -50,7 +50,7 @@ function Select<T extends string>({
          * sair do campo. Um toque no seletor de preço deixava a loja inteira
          * ampliada, com rolagem horizontal, até a pessoa recarregar.
          */
-        className={`min-h-11 cursor-pointer rounded-md border border-border-strong bg-transparent px-3 text-[16px] text-primary ${
+        className={`min-h-11 cursor-pointer rounded-full border border-border-strong bg-transparent px-3 text-[16px] text-primary ${
           block ? "mt-2 w-full" : ""
         }`}
       >
@@ -203,7 +203,7 @@ export function CatalogView({
                         } as React.CSSProperties)
                       : undefined
                   }
-                  className={`inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-md border px-4 text-[14px] font-medium transition-colors duration-150 ${
+                  className={`inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full border px-4 text-[14px] font-medium transition-colors duration-150 ${
                     active
                       ? "border-primary bg-primary text-background"
                       : "border-border-strong text-primary hover:border-primary"
@@ -254,12 +254,12 @@ export function CatalogView({
           type="button"
           onClick={() => setSheetOpen(true)}
           aria-haspopup="dialog"
-          className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border-strong px-4 text-[14px] font-medium text-primary sm:hidden"
+          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border-strong px-4 text-[14px] font-medium text-primary sm:hidden"
         >
           <SlidersHorizontal size={16} strokeWidth={1.75} aria-hidden />
           Filtrar e ordenar
           {activeCount > 0 && (
-            <span className="data rounded-md bg-primary px-1.5 text-[12px] text-background">
+            <span className="data rounded-full bg-primary px-1.5 text-[12px] text-background">
               {activeCount}
             </span>
           )}
@@ -285,7 +285,7 @@ export function CatalogView({
             /* `dvh` e não `vh`: com a barra de endereço do celular na tela,
                `85vh` já passava do que dá para ver. O recuo inferior respeita a
                barra de gestos do iPhone. */
-            className="absolute inset-x-0 bottom-0 max-h-[85dvh] animate-slide-up overflow-y-auto rounded-t-lg bg-surface p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-lg"
+            className="absolute inset-x-0 bottom-0 max-h-[85dvh] animate-slide-up overflow-y-auto rounded-t-2xl bg-surface p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-lg"
           >
             <div className="flex items-center justify-between">
               <h2 className="font-display text-heading-3">Filtrar e ordenar</h2>
@@ -306,7 +306,7 @@ export function CatalogView({
                 <button
                   type="button"
                   onClick={clear}
-                  className="min-h-12 flex-1 rounded-md border border-border-strong text-[15px] font-medium text-primary"
+                  className="min-h-12 flex-1 rounded-full border border-border-strong text-[15px] font-medium text-primary"
                 >
                   Limpar
                 </button>
@@ -314,7 +314,7 @@ export function CatalogView({
               <button
                 type="button"
                 onClick={() => setSheetOpen(false)}
-                className="min-h-12 flex-[2] rounded-md bg-primary text-[15px] font-semibold text-background"
+                className="min-h-12 flex-[2] rounded-full bg-primary text-[15px] font-semibold text-background"
               >
                 Ver {items.length} {items.length === 1 ? "peça" : "peças"}
               </button>

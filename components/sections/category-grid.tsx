@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Tilt } from "@/components/shared/tilt";
 import {
   CATEGORIES,
   storefrontCategories,
@@ -30,9 +31,8 @@ function CategoryBlock({ category }: { category: Category }) {
       }
       className="group flex min-w-0 flex-col"
     >
-      <span aria-hidden className="cat-bg h-[3px] w-full" />
-
-      <div className="relative mt-3 aspect-[4/5] overflow-hidden bg-surface-muted">
+      <Tilt>
+      <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-muted">
         <Image
           src={category.image}
           alt=""
@@ -40,7 +40,10 @@ function CategoryBlock({ category }: { category: Category }) {
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 260px"
           className="object-cover transition-transform duration-500 ease-[cubic-bezier(0.2,0.6,0.3,1)] group-hover:scale-[1.03]"
         />
+        {/* A cor de filamento da família, a mesma do chip do catálogo. */}
+        <span aria-hidden className="cat-bg absolute left-3 top-3 size-4 rounded-full ring-2 ring-background" />
       </div>
+      </Tilt>
 
       {/*
         Mesma correção do card de produto: no celular o nome fica em cima e a

@@ -38,7 +38,7 @@ export async function CustomOrderSection() {
       aria-labelledby="custom-titulo"
       className="shell pt-[clamp(72px,14vh,170px)]"
     >
-      <div className="flex flex-wrap gap-[clamp(28px,5vw,80px)] bg-surface-muted p-[clamp(28px,5vw,76px)]">
+      <div className="flex flex-wrap gap-[clamp(28px,5vw,80px)] rounded-2xl bg-surface-muted p-[clamp(28px,5vw,76px)]">
         <div className="min-w-[260px] flex-[1_1_min(100%,380px)]">
           <span className="label text-tertiary">Sob medida</span>
 
@@ -60,7 +60,7 @@ export async function CustomOrderSection() {
           <div className="mt-[30px] flex flex-wrap gap-3">
             <Link
               href="/personalizados"
-              className="inline-flex min-h-[52px] items-center rounded-md bg-primary px-[26px] text-[14px] font-semibold text-background transition-colors duration-300 hover:bg-accent"
+              className="inline-flex min-h-[52px] items-center rounded-full bg-primary px-[26px] text-[14px] font-semibold text-background btn-press hover:bg-accent"
             >
               Solicitar orçamento
             </Link>
@@ -69,7 +69,7 @@ export async function CustomOrderSection() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex min-h-[52px] items-center rounded-md border border-border-strong px-[22px] text-[14px] font-medium text-primary transition-colors duration-300 hover:border-accent hover:text-accent"
+                className="inline-flex min-h-[52px] items-center rounded-full border border-border-strong px-[22px] text-[14px] font-medium text-primary btn-press hover:border-accent hover:text-accent"
               >
                 Falar no WhatsApp
               </a>

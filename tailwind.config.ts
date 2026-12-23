@@ -86,14 +86,15 @@ const config: Config = {
         ],
       },
       /*
-       * Raio 0 na foto do produto (é objeto), 6px em controle e 8px em painel
-       * (é interface). A distinção é o que faz o objeto parecer objeto.
+       * Controles em pílula (`rounded-full`), campos com 10px, mídia e painéis
+       * com 20px — o mesmo canto arredondado das peças impressas.
        */
       borderRadius: {
-        sm: "0px",
-        md: "6px",
-        lg: "8px",
-        xl: "8px",
+        sm: "4px",
+        md: "10px",
+        lg: "14px",
+        xl: "18px",
+        "2xl": "20px",
       },
       /*
        * Duas sombras no sistema inteiro, e só para o que de fato flutua:

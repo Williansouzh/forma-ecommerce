@@ -11,7 +11,6 @@ import {
   getCartTotals,
 } from "@/stores/cart-store";
 import { useUIStore } from "@/stores/ui-store";
-import { ShippingNote } from "@/components/shared/shipping-note";
 import { formatPrice } from "@/lib/utils";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/constants";
 
@@ -67,9 +66,9 @@ export function CartDrawer() {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.4, ease: [0, 0, 0.2, 1] }}
-            className="fixed right-0 top-0 z-[80] flex h-dvh w-full max-w-[420px] flex-col border-l border-primary bg-surface shadow-[-8px_0_0_rgba(17,17,17,0.08)]"
+            className="fixed right-0 top-0 z-[80] flex h-dvh w-full max-w-[420px] flex-col border-l border-border-subtle bg-surface shadow-[-8px_0_0_rgba(17,17,17,0.08)]"
           >
-            <div className="flex items-center justify-between border-b border-primary px-6 py-5">
+            <div className="flex items-center justify-between border-b border-border-subtle px-6 py-5">
               <h2 className="font-display text-heading-3">
                 Carrinho{" "}
                 <span className="text-body-small text-tertiary">
@@ -80,7 +79,7 @@ export function CartDrawer() {
                 type="button"
                 onClick={closeCart}
                 aria-label="Fechar carrinho"
-                className="flex size-10 items-center justify-center border border-border-subtle text-secondary transition-colors hover:border-primary hover:text-primary"
+                className="flex size-10 items-center justify-center rounded-full border border-border-subtle text-secondary transition-colors hover:border-primary hover:text-primary"
               >
                 <X size={20} />
               </button>
@@ -88,7 +87,7 @@ export function CartDrawer() {
 
             {!hasHydrated ? null : items.length === 0 ? (
               <div className="flex flex-1 flex-col items-center justify-center gap-4 px-8 text-center">
-                <span className="flex size-16 items-center justify-center border border-primary bg-surface-muted text-tertiary">
+                <span className="flex size-16 items-center justify-center rounded-full border border-border-strong bg-surface-muted text-tertiary">
                   <ShoppingBag size={26} />
                 </span>
                 <p className="font-display text-heading-3">Seu carrinho está vazio</p>
@@ -98,14 +97,14 @@ export function CartDrawer() {
                 <Link
                   href="/colecoes"
                   onClick={closeCart}
-                  className="mt-2 inline-flex h-11 items-center border border-primary bg-primary px-6 label text-background transition-colors hover:bg-transparent hover:text-primary"
+                  className="mt-2 inline-flex h-11 items-center rounded-full bg-primary px-6 label text-background transition-colors hover:bg-accent"
                 >
                   Explorar coleções
                 </Link>
               </div>
             ) : (
               <>
-                <div className="border-b border-primary px-6 py-4">
+                <div className="border-b border-border-subtle px-6 py-4">
                   {missingForFreeShipping > 0 ? (
                     <p className="text-caption uppercase text-secondary">
                       Faltam{" "}
@@ -151,7 +150,7 @@ export function CartDrawer() {
                         transition={{ duration: 0.3 }}
                         className="flex gap-4 py-5"
                       >
-                        <div className="relative size-20 shrink-0 overflow-hidden border border-primary bg-surface-muted">
+                        <div className="relative size-20 shrink-0 overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                           {item.image && (
                             <Image
                               src={item.image}
@@ -192,7 +191,7 @@ export function CartDrawer() {
                             </p>
                           )}
                           <div className="mt-auto flex items-center justify-between pt-2">
-                            <div className="inline-flex items-center border border-primary">
+                            <div className="inline-flex items-center rounded-full border border-border-strong">
                               <button
                                 type="button"
                                 onClick={() =>
@@ -235,7 +234,7 @@ export function CartDrawer() {
                   </AnimatePresence>
                 </ul>
 
-                <div className="shrink-0 space-y-2 border-t border-primary px-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5">
+                <div className="shrink-0 space-y-2 border-t border-border-subtle px-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-5">
                   <div className="flex justify-between text-body-small text-secondary">
                     <span>Subtotal</span>
                     <span className="tabular-nums">{formatPrice(totals.subtotal)}</span>
@@ -250,11 +249,10 @@ export function CartDrawer() {
                     <span>Total</span>
                     <span className="tabular-nums">{formatPrice(totals.total)}</span>
                   </div>
-                  <ShippingNote subtotal={totals.subtotal} />
                   <button
                     type="button"
                     onClick={goToCheckout}
-                    className="mt-3 flex h-13 w-full items-center justify-center border border-primary bg-primary py-3.5 label text-background transition-all hover:bg-transparent hover:text-primary"
+                    className="mt-3 flex h-13 w-full items-center justify-center rounded-full bg-primary py-3.5 label text-background transition-all hover:bg-accent"
                   >
                     Finalizar compra
                   </button>

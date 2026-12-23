@@ -77,14 +77,14 @@ export function CheckoutClient({
             Obrigado, {order.data.firstName}! Enviamos a confirmação para{" "}
             <span className="font-medium text-primary">{order.data.email}</span>.
           </p>
-          <p className="mt-6 inline-block border border-primary bg-surface-muted px-5 py-2.5 text-heading-3 tabular-nums tracking-wide">
+          <p className="mt-6 inline-block rounded-lg border border-border-strong bg-surface-muted px-5 py-2.5 text-heading-3 tabular-nums tracking-wide">
             {order.id}
           </p>
 
           {order.paymentUrl && (
             <a
               href={order.paymentUrl}
-              className="mt-8 inline-flex h-13 items-center border border-primary bg-primary px-10 py-3.5 label text-background transition-colors hover:bg-transparent hover:text-primary"
+              className="mt-8 inline-flex h-13 items-center border border-primary bg-primary px-10 py-3.5 label text-background transition-colors hover:bg-accent"
             >
               Pagar agora
             </a>
@@ -170,7 +170,7 @@ export function CheckoutClient({
     return (
       <div className="shell pb-24 pt-[clamp(30px,6vh,70px)]">
         <div className="mx-auto max-w-md py-20 text-center">
-          <span className="mx-auto flex size-16 items-center justify-center border border-primary bg-surface-muted text-tertiary">
+          <span className="mx-auto flex size-16 items-center justify-center rounded-full border border-border-strong bg-surface-muted text-tertiary">
             <PackageSearch size={26} />
           </span>
           <h1 className="mt-6 font-display text-heading-2">Carrinho vazio</h1>
@@ -179,7 +179,7 @@ export function CheckoutClient({
           </p>
           <Link
             href="/colecoes"
-            className="mt-8 inline-flex h-12 items-center border border-primary bg-primary px-8 label text-background transition-colors hover:bg-transparent hover:text-primary"
+            className="mt-8 inline-flex h-12 items-center border border-primary bg-primary px-8 label text-background transition-colors hover:bg-accent"
           >
             Explorar coleções
           </Link>

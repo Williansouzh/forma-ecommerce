@@ -184,7 +184,7 @@ export function SearchOverlay() {
                               onClick={closeSearch}
                               className="group flex items-center gap-4 rounded-md px-2 py-3 transition-colors hover:bg-surface-muted"
                             >
-                              <div className="relative size-14 shrink-0 overflow-hidden rounded-md border border-border-subtle bg-surface-muted">
+                              <div className="relative size-14 shrink-0 overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                                 <Image
                                   src={product.images[0]?.url ?? ""}
                                   alt=""

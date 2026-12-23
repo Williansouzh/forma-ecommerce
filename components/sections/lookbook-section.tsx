@@ -14,7 +14,7 @@ import type { LookbookImage } from "@/types/settings";
 function Figure({ photo }: { photo: LookbookImage }) {
   return (
     <figure className="group/photo m-0 w-[min(72vw,360px)] shrink-0">
-      <div className="relative aspect-[4/5] overflow-hidden bg-surface-muted">
+      <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-muted">
         <Image
           src={photo.url}
           alt={photo.alt}

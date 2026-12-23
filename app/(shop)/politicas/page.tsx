@@ -54,7 +54,7 @@ export default function PoliciesPage() {
         {policies.map((policy) => (
           <section
             key={policy.title}
-            className="rounded-lg border border-border-subtle bg-surface p-6"
+            className="rounded-2xl border border-border-subtle bg-surface p-6"
           >
             <h2 className="font-display text-heading-3">{policy.title}</h2>
             <p className="mt-3 text-body-small leading-relaxed text-secondary">
@@ -64,7 +64,7 @@ export default function PoliciesPage() {
         ))}
       </div>
 
-      <div className="mt-12 rounded-lg bg-surface-muted p-6">
+      <div className="mt-12 rounded-2xl bg-surface-muted p-6">
         <p className="text-body-small text-secondary">
           Como tratamos seus dados:{" "}
           <Link href="/privacidade" className="font-medium text-accent">

@@ -57,7 +57,7 @@ export function OrderSummary({
        * coluna para a direita. Não há problema de ordem de foco porque o único
        * elemento focável daqui — o botão de abrir — é `lg:hidden`.
        */
-      className="order-first h-fit w-full rounded-lg border bg-surface lg:sticky lg:top-28 lg:order-last lg:w-[380px] lg:shrink-0"
+      className="order-first h-fit w-full rounded-2xl border bg-surface lg:sticky lg:top-28 lg:order-last lg:w-[380px] lg:shrink-0"
     >
       <button
         type="button"
@@ -104,7 +104,7 @@ export function OrderSummary({
               key={`${item.productId}-${item.variantId ?? "default"}`}
               className="flex items-center gap-3"
             >
-              <div className="relative size-14 shrink-0 overflow-hidden rounded-md border border-border-subtle bg-surface-muted">
+              <div className="relative size-14 shrink-0 overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                 {item.image && (
                   <Image
                     src={item.image}

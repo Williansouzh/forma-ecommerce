@@ -44,8 +44,8 @@ export function ProcessSection({ videoPoster }: { videoPoster?: HomeImage } = {}
         </div>
 
         <div className="mt-10 flex flex-wrap gap-[clamp(18px,3vw,40px)]">
-          <div className="min-w-[240px] flex-[1_1_min(100%,300px)] border border-border-strong p-[22px]">
-            <div className="relative h-[clamp(240px,40vh,380px)] overflow-hidden bg-surface">
+          <div className="min-w-[240px] flex-[1_1_min(100%,300px)] rounded-2xl bg-surface p-4">
+            <div className="relative h-[clamp(240px,40vh,380px)] overflow-hidden rounded-[4px] bg-surface">
               <AtelierVideo
                 src={ATELIER_MEDIA.process.src}
                 poster={poster.url}

@@ -123,7 +123,7 @@ export function PersonalizadosClient() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="flex h-fit flex-col items-center gap-4 rounded-xl border border-dashed py-16 text-center"
+              className="flex h-fit flex-col items-center gap-4 rounded-2xl border border-dashed py-16 text-center"
             >
               <CheckCircle2 size={44} className="text-success" />
               <h2 className="font-display text-heading-2">Solicitação recebida</h2>
@@ -220,7 +220,7 @@ export function PersonalizadosClient() {
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="mt-2 inline-flex h-11 cursor-pointer items-center gap-2 rounded-md border border-dashed border-strong px-5 text-body-small text-secondary transition-colors hover:border-accent hover:text-accent"
+                  className="mt-2 inline-flex h-11 cursor-pointer items-center gap-2 rounded-full border border-dashed border-strong px-5 text-body-small text-secondary transition-colors hover:border-accent hover:text-accent"
                 >
                   <Paperclip size={15} />
                   Anexar imagens
@@ -265,7 +265,7 @@ export function PersonalizadosClient() {
                     observer, ela some para quem tem JavaScript lento, para o
                     print do link e para quem chega com a página já rolada.
                   */}
-                  <div className="group relative aspect-[16/10] overflow-hidden rounded-lg border border-border-subtle bg-surface-muted">
+                  <div className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                     <Image
                       src={src}
                       alt={`Trabalho personalizado ${index + 1}`}

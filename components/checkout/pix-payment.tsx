@@ -51,7 +51,7 @@ function CopyButton({
     <button
       type="button"
       onClick={copy}
-      className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-border-strong px-4 text-[14px] font-medium text-primary transition-colors hover:border-accent hover:text-accent"
+      className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border border-border-strong px-4 text-[14px] font-medium text-primary transition-colors hover:border-accent hover:text-accent"
     >
       {copied ? (
         <Check size={15} strokeWidth={2} aria-hidden />
@@ -85,7 +85,7 @@ export function PixPayment({
   return (
     <section
       aria-labelledby="pix-titulo"
-      className="mt-10 rounded-lg border border-border-strong bg-surface p-[clamp(18px,4vw,28px)] text-left"
+      className="mt-10 rounded-2xl border border-border-strong bg-surface p-[clamp(18px,4vw,28px)] text-left"
     >
       <h2 id="pix-titulo" className="font-display text-heading-3">
         Pague com Pix
@@ -137,7 +137,7 @@ export function PixPayment({
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
-          className="mt-5 flex min-h-12 w-full items-center justify-center gap-2.5 rounded-md bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent"
+          className="mt-5 flex min-h-12 w-full items-center justify-center gap-2.5 rounded-full bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent"
         >
           <MessageCircle size={17} strokeWidth={1.75} aria-hidden />
           Enviar comprovante no WhatsApp

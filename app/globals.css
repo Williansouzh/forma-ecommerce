@@ -191,6 +191,32 @@ body {
     margin-top: clamp(64px, 8vw, 96px);
   }
 
+  /* Resposta ao toque de todo botão: a peça cede um pouco. */
+  .btn-press {
+    transition: scale 120ms var(--ease-forma), background-color 200ms,
+      border-color 200ms, color 200ms;
+  }
+
+  .btn-press:active {
+    scale: 0.96;
+  }
+
+  .tilt {
+    perspective: 900px;
+  }
+
+  .tilt-inner {
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transform-style: preserve-3d;
+    transition: transform 180ms var(--ease-forma);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tilt-inner {
+      transform: none;
+    }
+  }
+
   .nav-link {
     position: relative;
   }

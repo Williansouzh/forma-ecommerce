@@ -102,7 +102,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   href={`/produto/${item.slug}`}
                   className="group block"
                 >
-                  <div className="relative aspect-square overflow-hidden bg-surface-muted">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl bg-surface-muted">
                     {photo && (
                       <Image
                         src={photo.url}

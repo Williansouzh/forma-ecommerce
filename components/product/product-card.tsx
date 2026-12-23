@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Product } from "@/types/product";
+import { Tilt } from "@/components/shared/tilt";
 import { useUIStore } from "@/stores/ui-store";
 import { useCartStore } from "@/stores/cart-store";
 import { formatPrice, cn } from "@/lib/utils";
@@ -100,13 +101,19 @@ export function ProductCard({
     >
       {/* Sem moldura, sem sombra, sem filtro: o objeto recortado sobre a bancada.
           Proporção 4:5 em todas as telas — é o que deixa comparar tamanho. */}
+      <Tilt
+        className={cn(
+          "shrink-0",
+          isHorizontal ? "w-32 sm:w-44" : "w-full"
+        )}
+      >
       <Link
         href={`/produto/${product.slug}`}
         aria-label={product.name}
         tabIndex={-1}
         className={cn(
-          "relative block shrink-0 overflow-hidden bg-surface-muted",
-          isHorizontal ? "aspect-square w-32 sm:w-44" : "aspect-[4/5] w-full"
+          "relative block w-full overflow-hidden rounded-2xl bg-surface-muted",
+          isHorizontal ? "aspect-square" : "aspect-[4/5]"
         )}
       >
         {shownImage && (
@@ -131,7 +138,7 @@ export function ProductCard({
         )}
 
         {product.badge && (
-          <span className="absolute left-3 right-3 top-3 w-fit rounded-md bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
+          <span className="absolute left-3 right-3 top-3 w-fit rounded-full bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
             {product.badge}
           </span>
         )}
@@ -140,12 +147,13 @@ export function ProductCard({
             mede ~247px e, com só `left-3`, escorria por cima da foto inteira
             num card de 136px. */}
         {showCategory && category && (
-          <span className="absolute bottom-3 left-3 right-3 flex w-fit items-center gap-1.5 rounded-md bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
+          <span className="absolute bottom-3 left-3 right-3 flex w-fit items-center gap-1.5 rounded-full bg-background/95 px-2.5 py-1 text-caption uppercase text-primary">
             <span aria-hidden className="cat-bg size-2 shrink-0 rounded-full" />
             <span className="line-clamp-2">{category.name}</span>
           </span>
         )}
       </Link>
+      </Tilt>
 
       <div
         className={cn(
