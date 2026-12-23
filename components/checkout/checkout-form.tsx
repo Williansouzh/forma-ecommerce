@@ -192,7 +192,7 @@ export function CheckoutForm({
               autoComplete="postal-code"
               value={data.zipCode}
               onChange={(event) => set("zipCode")(maskCEP(event.target.value))}
-              className="tabular-nums"
+              className=""
               error={errors.zipCode}
             />
           </div>
@@ -294,7 +294,7 @@ export function CheckoutForm({
       <button
         type="submit"
         disabled={submitting}
-        className="mt-7 min-h-14 w-full rounded-md bg-primary text-[14.5px] font-semibold text-background transition-colors duration-300 hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50"
+        className="mt-7 min-h-14 w-full rounded-full bg-primary text-[14.5px] font-semibold text-background transition-colors duration-300 hover:bg-accent disabled:cursor-not-allowed disabled:opacity-50"
       >
         {submitting ? "Enviando…" : `Confirmar pedido · ${formatPrice(total)}`}
       </button>

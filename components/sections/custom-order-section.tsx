@@ -38,17 +38,16 @@ export async function CustomOrderSection() {
       aria-labelledby="custom-titulo"
       className="shell pt-[clamp(72px,14vh,170px)]"
     >
-      <div className="flex flex-wrap gap-[clamp(28px,5vw,80px)] bg-surface-muted p-[clamp(28px,5vw,76px)]">
+      <div className="flex flex-wrap gap-[clamp(28px,5vw,80px)] rounded-2xl bg-surface-muted p-[clamp(28px,5vw,76px)]">
         <div className="min-w-[260px] flex-[1_1_min(100%,380px)]">
-          <span className="label text-tertiary">Sob medida</span>
 
           <h2
             id="custom-titulo"
-            className="mt-[18px] font-display text-display-2"
+            className="font-display text-display-2"
           >
-            Você imagina.
+            Manda uma foto.
             <br />
-            <em className="italic text-accent">A gente imprime.</em>
+            <span className="text-accent">A gente modela.</span>
           </h2>
 
           <p className="mt-[22px] max-w-[380px] text-body text-secondary">
@@ -60,7 +59,7 @@ export async function CustomOrderSection() {
           <div className="mt-[30px] flex flex-wrap gap-3">
             <Link
               href="/personalizados"
-              className="inline-flex min-h-[52px] items-center rounded-md bg-primary px-[26px] text-[14px] font-semibold text-background transition-colors duration-300 hover:bg-accent"
+              className="inline-flex min-h-[52px] items-center rounded-full bg-primary px-[26px] text-[14px] font-semibold text-background btn-press hover:bg-accent"
             >
               Solicitar orçamento
             </Link>
@@ -69,7 +68,7 @@ export async function CustomOrderSection() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex min-h-[52px] items-center rounded-md border border-border-strong px-[22px] text-[14px] font-medium text-primary transition-colors duration-300 hover:border-accent hover:text-accent"
+                className="inline-flex min-h-[52px] items-center rounded-full border border-border-strong px-[22px] text-[14px] font-medium text-primary btn-press hover:border-accent hover:text-accent"
               >
                 Falar no WhatsApp
               </a>
@@ -83,7 +82,7 @@ export async function CustomOrderSection() {
               key={step.title}
               className="flex gap-[18px] border-t border-border-strong py-[18px]"
             >
-              <span className="shrink-0 pt-[5px] text-micro font-bold tabular-nums text-clay">
+              <span className="shrink-0 pt-[5px] text-micro font-bold text-clay">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <span>

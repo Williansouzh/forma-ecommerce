@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/shared/reveal-title";
 import Link from "next/link";
 
 /**
@@ -28,10 +29,10 @@ export function SectionHeading({
     <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-border-strong pb-5">
       <div className="flex items-baseline gap-4">
         {number && (
-          <span className="data text-[13px] text-tertiary">{number}</span>
+          <span className="text-[13px] text-tertiary">{number}</span>
         )}
         <h2 id={id} className="font-display text-display-2">
-          {title}
+          <Reveal>{title}</Reveal>
         </h2>
       </div>
 

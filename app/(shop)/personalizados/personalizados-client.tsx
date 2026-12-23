@@ -87,7 +87,7 @@ export function PersonalizadosClient() {
           animate="visible"
           className="max-w-3xl"
         >
-          <motion.p variants={fadeUp} className="text-caption uppercase text-accent">
+          <motion.p variants={fadeUp} className="text-caption text-accent">
             Sob medida
           </motion.p>
           <motion.h1
@@ -109,10 +109,10 @@ export function PersonalizadosClient() {
           {["Ideia", "Modelo 3D", "Material", "Produção", "Entrega"].map(
             (step, index) => (
               <li key={step} className="flex flex-col gap-2">
-                <span className="data text-heading-2 text-tertiary">
+                <span className="text-heading-2 text-tertiary">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="text-caption uppercase text-secondary">{step}</span>
+                <span className="text-caption text-secondary">{step}</span>
               </li>
             )
           )}
@@ -123,7 +123,7 @@ export function PersonalizadosClient() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="flex h-fit flex-col items-center gap-4 rounded-xl border border-dashed py-16 text-center"
+              className="flex h-fit flex-col items-center gap-4 rounded-2xl border border-dashed py-16 text-center"
             >
               <CheckCircle2 size={44} className="text-success" />
               <h2 className="font-display text-heading-2">Solicitação recebida</h2>
@@ -168,7 +168,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div className="flex w-full flex-col gap-1.5">
-                <label htmlFor="custom-type" className="text-caption uppercase text-secondary">
+                <label htmlFor="custom-type" className="text-caption text-secondary">
                   Tipo de peça
                 </label>
                 <select
@@ -189,7 +189,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div className="flex w-full flex-col gap-1.5">
-                <label htmlFor="custom-description" className="text-caption uppercase text-secondary">
+                <label htmlFor="custom-description" className="text-caption text-secondary">
                   Descreva sua ideia
                 </label>
                 <textarea
@@ -204,7 +204,7 @@ export function PersonalizadosClient() {
               </div>
 
               <div>
-                <p className="text-caption uppercase text-secondary">
+                <p className="text-caption text-secondary">
                   Referências (opcional)
                 </p>
                 <input
@@ -220,7 +220,7 @@ export function PersonalizadosClient() {
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  className="mt-2 inline-flex h-11 cursor-pointer items-center gap-2 rounded-md border border-dashed border-strong px-5 text-body-small text-secondary transition-colors hover:border-accent hover:text-accent"
+                  className="mt-2 inline-flex h-11 cursor-pointer items-center gap-2 rounded-full border border-dashed border-strong px-5 text-body-small text-secondary transition-colors hover:border-accent hover:text-accent"
                 >
                   <Paperclip size={15} />
                   Anexar imagens
@@ -265,7 +265,7 @@ export function PersonalizadosClient() {
                     observer, ela some para quem tem JavaScript lento, para o
                     print do link e para quem chega com a página já rolada.
                   */}
-                  <div className="group relative aspect-[16/10] overflow-hidden rounded-lg border border-border-subtle bg-surface-muted">
+                  <div className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-border-subtle bg-surface-muted">
                     <Image
                       src={src}
                       alt={`Trabalho personalizado ${index + 1}`}

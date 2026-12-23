@@ -47,7 +47,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       ref={ref}
       type={type}
       className={cn(
-        "inline-flex items-center justify-center gap-2.5 whitespace-nowrap rounded-md font-display transition-colors duration-200 disabled:pointer-events-none disabled:opacity-40",
+        "inline-flex items-center justify-center gap-2.5 btn-press whitespace-nowrap rounded-full font-display disabled:pointer-events-none disabled:opacity-40",
         variant !== "link" && sizeClasses[size],
         variantClasses[variant],
         className

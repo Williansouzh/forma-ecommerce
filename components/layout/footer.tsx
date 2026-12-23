@@ -44,7 +44,6 @@ export async function Footer() {
 
           <p className="mt-3.5 max-w-[320px] text-body-small text-secondary">
             Objetos impressos em 3D, um por vez, em Campina Grande — PB.
-            Transformando ideias em coisas que dá pra segurar.
           </p>
 
           {whatsappUrl && (
@@ -94,7 +93,12 @@ export async function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-[clamp(34px,6vh,70px)] flex w-full max-w-[1360px] flex-wrap items-center justify-between gap-x-5 gap-y-3 border-t border-border-subtle pt-[18px] text-[13px] text-tertiary">
+      {/* A assinatura do tamanho da loja, fechando a página. */}
+      <p aria-hidden className="mx-auto mt-[clamp(40px,7vh,80px)] w-full max-w-[1360px] select-none text-center">
+        <Logotipo className="text-[clamp(72px,23vw,330px)] font-bold" />
+      </p>
+
+      <div className="mx-auto mt-[clamp(24px,4vh,48px)] flex w-full max-w-[1360px] flex-wrap items-center justify-between gap-x-5 gap-y-3 border-t border-border-subtle pt-[18px] text-[13px] text-tertiary">
         <span>
           © {year} {SITE_NAME}
           {/* Decreto 7.962/2013: razão social, documento e endereço visíveis. */}

@@ -32,7 +32,7 @@ export function Toaster() {
               exit={{ opacity: 0, y: 12, scale: 0.96 }}
               transition={{ duration: 0.3, ease: EASE_OUT }}
               onClick={() => dismissToast(toast.id)}
-              className="pointer-events-auto mb-2 flex items-center gap-2.5 rounded-md bg-primary px-5 py-3 text-body-small text-background shadow-xl"
+              className="pointer-events-auto mb-2 flex items-center gap-2.5 rounded-full bg-primary px-5 py-3 text-body-small text-background shadow-xl"
             >
               <Icon size={18} className="shrink-0" style={{ color: "var(--color-accent)" }} />
               {toast.message}

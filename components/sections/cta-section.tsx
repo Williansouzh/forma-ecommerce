@@ -52,7 +52,7 @@ export async function CTASection() {
 
       {/* Para quem chegou até aqui e não achou: o caminho da encomenda, agora
           como alternativa e não como tese da página. */}
-      <div className="ink mt-12 flex flex-wrap items-center justify-between gap-6 rounded-lg p-[clamp(24px,4vw,40px)]">
+      <div className="ink mt-12 flex flex-wrap items-center justify-between gap-6 rounded-2xl p-[clamp(24px,4vw,40px)]">
         <div className="min-w-0 flex-[1_1_min(100%,420px)]">
           <h3 className="font-display text-heading-1">
             Não achou? A gente modela.
@@ -69,7 +69,7 @@ export async function CTASection() {
               href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex min-h-12 items-center gap-2.5 rounded-md bg-primary px-6 text-[15px] font-semibold text-background transition-colors duration-200 hover:bg-accent"
+              className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-primary px-6 text-[15px] font-semibold text-background btn-press hover:bg-accent"
             >
               Mandar minha ideia
               <ArrowRight
@@ -82,7 +82,7 @@ export async function CTASection() {
           )}
           <Link
             href="/personalizados"
-            className="inline-flex min-h-12 items-center rounded-md border border-border-strong px-6 text-[15px] font-medium text-primary transition-colors duration-200 hover:border-primary"
+            className="inline-flex min-h-12 items-center rounded-full border border-border-strong px-6 text-[15px] font-medium text-primary transition-colors duration-200 hover:border-primary"
           >
             Como funciona
           </Link>

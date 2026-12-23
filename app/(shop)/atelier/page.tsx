@@ -60,15 +60,15 @@ export default async function AtelierPage() {
 
       <section className="shell pt-[clamp(34px,6vh,70px)]">
         <div className="flex flex-wrap gap-[clamp(18px,3vw,40px)]">
-          <div className="min-w-[260px] flex-[1_1_min(100%,460px)] border border-border-strong p-5">
-            <div className="relative h-[clamp(260px,44vh,440px)] overflow-hidden bg-surface-muted">
+          <div className="min-w-[260px] flex-[1_1_min(100%,460px)] rounded-2xl bg-surface p-3">
+            <div className="relative h-[clamp(260px,44vh,440px)] overflow-hidden rounded-2xl bg-surface-muted">
               <AtelierVideo
                 src={ATELIER_MEDIA.bench.src}
                 poster={media.atelierBench.url}
                 alt={media.atelierBench.alt}
               />
             </div>
-            <div className="data mt-3.5 flex justify-between text-[13px] text-tertiary">
+            <div className="mt-3.5 flex justify-between text-[13px] text-tertiary">
               <span>Bancada · em produção</span>
               <span className="text-clay">0,12 mm</span>
             </div>
@@ -89,7 +89,7 @@ export default async function AtelierPage() {
           >
             Materiais
           </h2>
-          <span className="text-caption uppercase text-tertiary">
+          <span className="text-caption text-tertiary">
             o que usamos e por quê
           </span>
         </div>
@@ -98,15 +98,15 @@ export default async function AtelierPage() {
           {MATERIALS.map((material) => (
             <article
               key={material.name}
-              className="border border-border-subtle bg-surface p-[22px]"
+              className="rounded-2xl border border-border-subtle bg-surface p-[22px]"
             >
               <h3 className="font-display text-[22px]">{material.name}</h3>
               <p className="mb-4 mt-2.5 text-[14.5px] leading-[1.55] text-secondary">
                 {material.use}
               </p>
-              <div className="flex justify-between gap-2.5 border-t border-border-subtle pt-3 text-[12px] uppercase tracking-[0.1em] text-tertiary">
+              <div className="flex justify-between gap-2.5 border-t border-border-subtle pt-3 text-[12px] text-tertiary">
                 <span>{material.finish}</span>
-                <span className="tabular-nums">{material.time}</span>
+                <span className="">{material.time}</span>
               </div>
             </article>
           ))}
@@ -120,7 +120,7 @@ export default async function AtelierPage() {
           {GALLERY.map((photo) => (
             <div
               key={photo.src}
-              className="relative aspect-square min-w-0 flex-[1_1_min(100%,280px)] overflow-hidden bg-surface-muted"
+              className="relative aspect-square min-w-0 flex-[1_1_min(100%,280px)] overflow-hidden rounded-2xl bg-surface-muted"
             >
               <Image
                 src={photo.src}
@@ -136,13 +136,13 @@ export default async function AtelierPage() {
         <div className="mt-[clamp(30px,6vh,60px)] flex flex-wrap gap-3">
           <Link
             href="/personalizados"
-            className="inline-flex min-h-[54px] items-center rounded-md bg-primary px-7 text-[14px] font-semibold text-background transition-colors duration-300 hover:bg-accent"
+            className="inline-flex min-h-[54px] items-center rounded-full bg-primary px-7 text-[14px] font-semibold text-background transition-colors duration-300 hover:bg-accent"
           >
             Solicitar orçamento
           </Link>
           <Link
             href="/colecoes"
-            className="inline-flex min-h-[54px] items-center rounded-md border border-border-strong px-6 text-[14px] font-medium transition-colors duration-300 hover:border-accent hover:text-accent"
+            className="inline-flex min-h-[54px] items-center rounded-full border border-border-strong px-6 text-[14px] font-medium transition-colors duration-300 hover:border-accent hover:text-accent"
           >
             Ver a coleção
           </Link>

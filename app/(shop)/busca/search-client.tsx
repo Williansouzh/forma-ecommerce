@@ -83,7 +83,7 @@ export function SearchPageClient() {
               showFilters={false}
             />
           ) : (
-            <div className="rounded-lg border border-dashed border-strong py-20 text-center">
+            <div className="rounded-2xl border border-dashed border-strong py-20 text-center">
               <p className="font-display text-heading-3">
                 Nenhum resultado para “{query}”
               </p>

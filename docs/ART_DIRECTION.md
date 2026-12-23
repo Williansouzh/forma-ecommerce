@@ -221,3 +221,29 @@ descoberta nova continua quebrando o build.
 - `--font-body: 'Inter', 'Suisse Int'l'` tem apóstrofo não escapado, o que quebra
   o parse da declaração inteira
 - Testes e CI/CD são aspiracionais: não há `.github/workflows`, Jest ou Playwright
+
+---
+
+# Revisão v4 — palco 3D (23 Dez 2026)
+
+Pedida pelo dono da loja. Onde contradiz o que está acima, vale esta.
+
+| ID | Classe | Decisão |
+|---|---|---|
+| A-047 | **INVENT** | Hero escuro com o logotipo "camada." extrudado em three.js, impresso camada por camada, com bico, linhas de camada e peças nas cores de filamento. Exceção à regra "logotipo é texto" do manual: vale só no hero |
+| A-048 | **ADAPT** | O three.js entra por `import()` no navegador. Sem WebGL fica o logotipo em texto; com movimento reduzido, um quadro parado |
+| A-049 | **REVISADA** | A-012: controles em pílula, campos com 10px, fotos e painéis com 20px |
+| A-050 | **ADAPT** | Cards de produto e categoria inclinam em 3D sob o mouse (`components/shared/tilt.tsx`); no toque não se movem |
+
+---
+
+# Revisão v5 — movimento (23 Dez 2026)
+
+Pedida pelo dono da loja, a partir de vídeos de referência.
+
+| ID | Classe | Decisão |
+|---|---|---|
+| A-051 | **ADAPT** | Vitrine presa na rolagem: peça recortada sobre palavra gigante, fundo na cor da peça. Recortes em `public/images/cutouts/`, cadastro em `lib/showcase.ts`. Substitui os destaques em grade |
+| A-052 | **INVENT** | "Sete horas de máquina": vaso 3D que passa pelas cinco etapas conforme a rolagem |
+| A-053 | **ADAPT** | Faixa com os nomes das peças, galeria horizontal presa no desktop e títulos que sobem ao entrar |
+| A-054 | **REVISADA** | Saem mono, algarismo tabular, etiqueta em caixa alta espaçada e o rótulo "Ao vivo" sobre vídeo gravado |

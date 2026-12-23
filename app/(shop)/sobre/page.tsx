@@ -53,7 +53,7 @@ export default function SobrePage() {
         {GALLERY.map((photo) => (
           <div
             key={photo.src}
-            className="relative aspect-square min-w-0 flex-[1_1_min(100%,300px)] overflow-hidden bg-surface-muted"
+            className="relative aspect-square min-w-0 flex-[1_1_min(100%,300px)] overflow-hidden rounded-2xl bg-surface-muted"
           >
             <Image
               src={photo.src}
